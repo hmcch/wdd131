@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mexico</title>
+    <meta name="description"
+        content="WDD 131 | Dynamic Web Fundamentals: A brief look of mexican weather data by Héctor Miguel Castro Chávez. Basic HTML structure, CSS and JS functionalities.">
+    <meta name="author" content="Héctor Miguel Castro Chávez">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/place.css">
+    <link rel="stylesheet" href="styles/place-large.css">
+    <link rel="icon" href="data:,"><!--Its valid HTML5 and prevents browsers to always look for the /favicon.ico.-->
+    <script src="scripts/place.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Mexico</h1>
+    </header>
+    <main>
+        <section class="hero">
+            <picture>
+                <source media="(min-width: 1000px)" srcset="images/mexican-wolve-large-hero.webp">
+                <source media="(min-width: 720px)" srcset="images/mexican-wolve-medium-hero.webp">
+                <img src="images/mexican-wolve-small-hero.webp" alt="Mexican Wolfe">
+            </picture>
+        </section>
+        <section class="data">
+            <h2>Data</h2>
+            <ul>
+                <li>
+                    <span class="data-info">Area: </span>
+                    <span class="data-details">1.964 million sq km</span>
+                </li>
+                <li><span class="data-info">Population: </span><span class="data-details"> 132.7 million</span>
+                </li>
+                <li><span class="data-info">Capital: </span><span class="data-details"> Mexico City</span></li>
+                <li><span class="data-info">Languages: </span><span class="data-details"> Spanish</span></li>
+                <li><span class="data-info">Currency: </span><span class="data-details"> Mexican Peso</span></li>
+                <li><span class="data-info">Time Zone: </span><span class="data-details"> GMT-06</span></li>
+                <li><span class="data-info">Calling Code: </span><span class="data-details">+52</span></li>
+                <li><span class="data-info">Internet TLD: </span><span class="data-details">.mx</span></li>
+            </ul>
+        </section>
+        <section class="weather">
+            <h2>Weather</h2>
+            <div class="icon">
+                <img src="images/rainy-icon.svg" alt="Weather raining icon">
+            </div>
+            <ul>
+                <li>
+                    <span class="data-info">Temperature: </span>
+                    <span class="data-details"><span id="temperature">20</span> ºC</span>
+                </li>
+                <li><span class="data-info">Conditions: </span><span class="data-details">Raining</span></li>
+                <li><span class="data-info">Wind: </span><span class="data-details"><span id="windSpeed">5</span>
+                        km/h</span></li>
+                <li>
+                    <span class="data-info">Wind Chill: </span>
+                    <span class="data-details">
+                        <span id="windChill"></span>
+                    </span>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> 🦅 Héctor Miguel Castro Chávez 🦅 Mexico</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
