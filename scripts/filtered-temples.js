@@ -117,7 +117,7 @@ const temples = [
         area: 45800,
         imageUrl:
             "https://churchofjesuschristtemples.org/assets/img/temples/_temp/056-Madrid-Spain-Temple.jpg",
-        alt: "Rome Temple",
+        alt: "Madrid Temple",
     },
 ];
 
