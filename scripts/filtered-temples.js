@@ -93,13 +93,13 @@ const temples = [
         alt: "Puebla Temple",
     },
     {
-        templeName: "San Luis Potosi Mexico",
-        location: "San Luis Potosi, San Luis Potosi, Mexico",
-        dedicated: "2026, November, 1",
-        area: 9300,
+        templeName: "Oaxaca Mexico",
+        location: "Oaxaca, Oaxaca, Mexico",
+        dedicated: "2000, March, 1",
+        area: 10700,
         imageUrl:
-            "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-74923-main.jpg",
-        alt: "San Luis Potosi Temple",
+            "https://churchofjesuschristtemples.org/assets/img/temples/oaxaca-mexico-temple/oaxaca-mexico-temple-41774-main.jpg",
+        alt: "Oaxaca Temple",
     },
     {
         templeName: "Rome Italy",
