@@ -101,6 +101,24 @@ const temples = [
             "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-74923-main.jpg",
         alt: "San Luis Potosi Temple",
     },
+    {
+        templeName: "Rome Italy",
+        location: "Rome, Italy",
+        dedicated: "2019, March, 10-12",
+        area: 41010,
+        imageUrl:
+            "https://churchofjesuschristtemples.org/assets/img/temples/rome-italy-temple/rome-italy-temple-2642-main.jpg",
+        alt: "Rome Temple",
+    },
+    {
+        templeName: "Madrid Spain",
+        location: "Madrid, Spain",
+        dedicated: "1993, April, 4",
+        area: 45800,
+        imageUrl:
+            "https://churchofjesuschristtemples.org/assets/img/temples/_temp/056-Madrid-Spain-Temple.jpg",
+        alt: "Rome Temple",
+    },
 ];
 
 hamButton.addEventListener("click", () => {
