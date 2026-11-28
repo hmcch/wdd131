@@ -75,15 +75,6 @@ const temples = [
         alt: "Mexico City Temple",
     },
     {
-        templeName: "Chiapas Mexico",
-        location: "Tuxtla Gutierrez, Chiapas, Mexico",
-        dedicated: "2000, March, 12",
-        area: 10700,
-        imageUrl:
-            "https://churchofjesuschristtemples.org/assets/img/temples/tuxtla-gutierrez-mexico-temple/tuxtla-gutierrez-mexico-temple-15226-main.jpg",
-        alt: "Tuxtla Gutierrez Temple",
-    },
-    {
         templeName: "Merida Mexico",
         location: "Merida, Yucatan, Mexico",
         dedicated: "2000, July, 8",
@@ -100,6 +91,15 @@ const temples = [
         imageUrl:
             "https://churchofjesuschristtemples.org/assets/img/temples/puebla-mexico-temple/puebla-mexico-temple-46342-main.jpg",
         alt: "Puebla Temple",
+    },
+    {
+        templeName: "San Luis Potosi Mexico",
+        location: "San Luis Potosi, San Luis Potosi, Mexico",
+        dedicated: "2026, November, 1",
+        area: 9300,
+        imageUrl:
+            "https://churchofjesuschristtemples.org/assets/img/temples/san-luis-potosi-mexico-temple/san-luis-potosi-mexico-temple-74923-main.jpg",
+        alt: "San Luis Potosi Temple",
     },
 ];
 
