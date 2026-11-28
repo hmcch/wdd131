@@ -160,7 +160,7 @@ function createCard(filteredTemples) {
       </li>
       <li>
           <span class="data-label">Size: </span>
-          <span class="data-information">${temple.area} sq fit</span>
+          <span class="data-information">${temple.area} sq feet</span>
       </li>
     </ul>`
 
