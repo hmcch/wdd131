@@ -2,8 +2,8 @@
     --primary-color: #39c096;
     --secondary-color: #fffff2;
     --accent-color: #111827;
-    --heading-font: "Albert Sans", serif;
-    --body-font: "Albert Sans", sans-serif;
+    --heading-font: "Albert Sans";
+    --body-font: "Albert Sans";
     --accent-font: "Albert Sans", cursive;
 }
 
@@ -120,6 +120,6 @@ footer p {
 @media screen and (min-width: 720px) {
     .desktop-wireframe {
         display: grid;
-        gap: 12px
+        gap: 12px;
     }
 }
