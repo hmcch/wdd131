@@ -333,11 +333,14 @@ body {
 
 .about-content {
     max-width: 100%;
+    text-align: center;
 }
 
 .about-text {
     color: #374151;
     margin-bottom: 1rem;
+    margin: 0 auto 1rem;
+    max-width: 62ch;
 }
 
 /* Call to Action Section */
@@ -427,7 +430,7 @@ body {
     border: 1px solid var(--color-border);
     border-radius: 2.5px;
     font-size: 1rem;
-    background-color: blue;
+    background-color: var(--primary-color);
     cursor: pointer;
 }
 
@@ -494,7 +497,7 @@ body {
     font-weight: 500;
     text-align: right;
     text-decoration: none;
-    /* Delete the underline */
+    /* To delete the underline */
     border-radius: 10px;
     cursor: pointer;
     border: 1px solid transparent;
@@ -502,8 +505,7 @@ body {
 
 /* Style for green button */
 .btn-primary {
-    background-color: var(--primary-color);
-    /*primary color */
+    background-color: var(--color-text-darker);
     color: var(--color-bg);
     border: 1px solid var(--primary-dark);
 }
