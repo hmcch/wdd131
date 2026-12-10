@@ -297,7 +297,7 @@ body {
     margin: 0 auto;
 }
 
-.club-description-section {
+.scooters-description-section {
     padding: 4rem 0;
     background-color: var(--color-bg-gray);
     text-align: center;
@@ -340,7 +340,7 @@ body {
     color: #374151;
     margin-bottom: 1rem;
     margin: 0 auto 1rem;
-    max-width: 62ch;
+    max-width: 100ch;
 }
 
 /* Call to Action Section */

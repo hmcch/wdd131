@@ -1,28 +1,28 @@
-// DATA (array of all the routes)
-const bikeRoutes = [
+// All the routes
+const scooterRoutes = [
     {
         id: 1,
-        name: 'Tepoztlán “Magical Town” Tour',
-        location: 'Tepoztlán, Morelos',
+        name: ' “Historic Center” ',
+        location: 'Cuauhtémoc, México City',
         difficulty: 'Easy',
-        description: 'A scenic tour through colonial streets and mountain views.',
-        imageUrl: 'https://images.unsplash.com/photo-1687964057535-271dc28dd76c?auto=format&fit=crop&q=80&w=1080'
+        description: 'A classic tour through some of the most emblematic historical buildings',
+        imageUrl: 'https://images.unsplash.com/photo-1585464231875-d9ef1f5ad396?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D'
     },
     {
         id: 2,
-        name: 'Zempoala Lakes Trail',
-        location: 'Huitzilac, Morelos',
-        difficulty: 'Moderate',
-        description: 'The beauty of pristine lakes surrounded by pine forests.',
-        imageUrl: 'https://images.unsplash.com/photo-1739430829079-a69ab91cca9d?auto=format&fit=crop&q=80&w=1080'
+        name: 'Chapultepec Castle',
+        location: 'Miguel Hidalgo, México City',
+        difficulty: 'Intermediate',
+        description: 'An amazing castle that is surrounded by a huge forest along a lake.',
+        imageUrl: 'https://www.chapultepec.com.mx/imagenes/contenido/main_CastilloChapultepec.jpg'
     },
     {
         id: 3,
-        name: 'Sierra de Chalchihuites Mountain Trail',
-        location: 'Tlayacapan, Morelos',
-        difficulty: 'Challenging',
-        description: 'Steep climbs and technical descents for experts.',
-        imageUrl: 'https://images.unsplash.com/photo-1579653282779-ad1a8be6d2ed?auto=format&fit=crop&q=80&w=1080'
+        name: 'Basílica de Guadalupe',
+        location: 'Gustavo A. Madero, México City',
+        difficulty: 'High',
+        description: 'The biggest catholic building in Mexico that receives hundreds of thousands of visitors every year ',
+        imageUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG/250px-Mexico_city_Insigne_y_Nacional_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_de_Guadalupe.JPG?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail'
     }
 ];
 
@@ -47,7 +47,7 @@ function renderRoutes(data) {
     }).join('');
 }
 
-// 2. Form Function (For joinus.html)
+// 2. Form Function (For contact.html)
 function setupJoinForm() {
     const joinForm = document.getElementById('joinForm');
     if (!joinForm) return;
@@ -86,12 +86,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     const diffFilter = document.getElementById('difficultyFilter');
     if (document.getElementById('routesGrid')) {// 4. Check if the user is on the Routes page to show the routes information, otherwise do no show anything related to it
-        renderRoutes(bikeRoutes); // List of all the routes with its information (images and text)
+        renderRoutes(scooterRoutes); // List of all the routes with its information (images and text)
 
         if (diffFilter) {
             diffFilter.addEventListener('change', function (e) {
                 const selected = e.target.value;
-                const filtered = bikeRoutes.filter(function (r) {
+                const filtered = scooterRoutes.filter(function (r) {
                     return selected === 'all' || r.difficulty === selected;
                 });
                 renderRoutes(filtered);
