@@ -357,8 +357,8 @@ body {
 
 /* Page Header */
 .page-header {
-    background-color: var(--primary-color);
-    /*primary color */
+    position: relative;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #047857 100%);
     color: white;
     padding: 3rem 0;
 }
